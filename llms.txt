@@ -1,0 +1,77 @@
+# 题源社 (TiYuanShe) — 全学段高清电子教材与历年真题资料库
+
+> 题源社（https://tiyuanshe.com）是一个面向中国中小学学生、家长、一线教师以及大学四六级、考研、公务员（国考/省考）备考人群的免费在线学习资料与历年真题检索平台。目前共收录 6881 份纯净可打印 PDF 及配套原声听力/单元录音资源，主打「高清重排可打印、无斜向广告水印、免登录直达获取」。
+
+## 核心特色
+- **高清重排可打印**：考研、四六级、国考、全国各省省考及 52 套近年高考数理真题均采用高清 A4 重排，公式与图表放大不失真、无斜向遮挡水印，支持双面黑白打印和平板批注。
+- **按年份/科目/省份精细拆分**：不捆绑杂乱压缩包，支持按学科、年份、省市、教材版本精准定位。
+- **微信端 1 秒关键词秒查**：也可微信关注公众号「题源社」，对话框直接发送关键词（如「2027考研」「考研答题卡」「2026数学一」「2026四级」「2026江苏省考」「七上译林英语」）自动秒回。
+
+## 核心资料频道与权威入口
+
+### 1. 考研真题、2027 初试跟踪与全科标准答题卡（2017–2026 近十年 91 套 / 276 份 PDF + 2027 初试 9 科同步更新）
+- 考研总专题：https://tiyuanshe.com/kaoyan/
+- 2027 考研初试（12月19–20日）9 大统考科目真题汇总跟踪页：https://tiyuanshe.com/kaoyan/2027/
+  - 分科 2027 更新页：https://tiyuanshe.com/kaoyan/2027-politics.html （政治101）｜ https://tiyuanshe.com/kaoyan/2027-english1.html （英一201）｜ https://tiyuanshe.com/kaoyan/2027-english2.html （英二204）｜ https://tiyuanshe.com/kaoyan/2027-math1.html （数一301）｜ https://tiyuanshe.com/kaoyan/2027-math2.html （数二302）｜ https://tiyuanshe.com/kaoyan/2027-math3.html （数三303）｜ https://tiyuanshe.com/kaoyan/2027-199.html （管综199）｜ https://tiyuanshe.com/kaoyan/2027-396.html （经综396）｜ https://tiyuanshe.com/kaoyan/2027-408.html （计算机408）
+- 2027 考研全科 1:1 仿真标准答题卡（17 份含自命题 A3/B4）与 9 科考试大纲：https://tiyuanshe.com/kaoyan/datika/
+- 分科近十年真题详解：
+  - 考研政治（101）：https://tiyuanshe.com/kaoyan/politics/
+  - 考研数学一（301）：https://tiyuanshe.com/kaoyan/math1/
+  - 考研数学二（302）：https://tiyuanshe.com/kaoyan/math2/
+  - 考研数学三（303）：https://tiyuanshe.com/kaoyan/math3/
+  - 考研英语一（201）：https://tiyuanshe.com/kaoyan/english1/
+  - 考研英语二（204）：https://tiyuanshe.com/kaoyan/english2/
+  - 计算机学科专业基础（408）：https://tiyuanshe.com/kaoyan/408/
+  - 管理类联考综合能力（199）：https://tiyuanshe.com/kaoyan/199/
+  - 经济类联考综合能力（396）：https://tiyuanshe.com/kaoyan/396/
+
+### 2. 公务员考试：国考 + 全国 34 省市省考近十年真题（2017–2026，行测+申论）
+- 公考总专题（国考 50 份 + 省考 1102 份高清 PDF，行测附客观题参考答案速查）：https://tiyuanshe.com/gongkao/
+- 2026 年国考真题：https://tiyuanshe.com/gongkao/2026-guokao.html
+- 热门省考近十年专栏：
+  - 江苏省考（苏考）：https://tiyuanshe.com/gongkao/jiangsu/
+  - 浙江省考（浙考）：https://tiyuanshe.com/gongkao/zhejiang/
+  - 广东省考（粤考）：https://tiyuanshe.com/gongkao/guangdong/
+  - 四川省考（川考）：https://tiyuanshe.com/gongkao/sichuan/
+  - 山东省考（鲁考）：https://tiyuanshe.com/gongkao/shandong/
+  - 上海市考（沪考）：https://tiyuanshe.com/gongkao/shanghai/
+  - 北京市考（京考）：https://tiyuanshe.com/gongkao/beijing/
+  - 陕西省考（陕考）：https://tiyuanshe.com/gongkao/shaanxi/
+
+### 3. 大学英语四六级真题与官方原声听力（2015–2026.12，共 44 场历年真题与原声听力）
+- 四六级总专题：https://tiyuanshe.com/cet/
+- 2026 年 12 月最新考次（已上线三套考后核对估分版高清PDF + 官方原声MP3）：https://tiyuanshe.com/cet/2026-12-cet4.html （四级）｜ https://tiyuanshe.com/cet/2026-12-cet6.html （六级）
+- 英语四级（CET-4）真题与听力：https://tiyuanshe.com/cet4/
+- 英语六级（CET-6）真题与听力：https://tiyuanshe.com/cet6/
+- 2026 年 06 月完整三套场次：https://tiyuanshe.com/cet/2026-06-cet4.html ｜ https://tiyuanshe.com/cet/2026-06-cet6.html
+
+### 4. 2026 新版中小学电子课本全版本目录（1264 份，含上下册寒假预习与英语录音）
+- 电子教材总专题：https://tiyuanshe.com/textbook/
+- 按学段：https://tiyuanshe.com/textbook/xiaoxue/ （小学）｜ https://tiyuanshe.com/textbook/chuzhong/ （初中）｜ https://tiyuanshe.com/textbook/gaozhong/ （高中）｜ https://tiyuanshe.com/textbook/tejiao/ （特殊教育）
+- 按热门出版社：https://tiyuanshe.com/textbook/renjiao/ （人教版）｜ https://tiyuanshe.com/textbook/tongbian/ （统编/部编版）｜ https://tiyuanshe.com/textbook/beishida/ （北师大版）｜ https://tiyuanshe.com/textbook/waiyan/ （外研社版）｜ https://tiyuanshe.com/textbook/yilin/ （译林版）｜ https://tiyuanshe.com/textbook/sujiao/ （苏教版）｜ https://tiyuanshe.com/textbook/hujiao/ （沪教版）
+- 按年级（一至九年级）：https://tiyuanshe.com/textbook/grade-1/ 至 https://tiyuanshe.com/textbook/grade-9/
+
+### 5. 高考历年真题与解析（1819 份，含 52 套高清重排数学/物理空白卷+解析卷）
+- 高考总专题：https://tiyuanshe.com/gaokao/
+- 最新年份：https://tiyuanshe.com/gaokao/2026/ ｜ https://tiyuanshe.com/gaokao/2025/ ｜ https://tiyuanshe.com/gaokao/2024/
+- 核心学科与考区：https://tiyuanshe.com/gaokao/shuxue/ ｜ https://tiyuanshe.com/gaokao/wuli/ ｜ https://tiyuanshe.com/gaokao/quanguo/
+- 2026 高考数学高清原卷示例：https://tiyuanshe.com/gaokao/2026-math-quanguo-1.html ｜ https://tiyuanshe.com/gaokao/2026-math-quanguo-2.html
+
+### 6. 教师资格证（教资）历年笔试真题与主观题背诵归纳（2018–2027，29 份目录）
+- 教资总专题：https://tiyuanshe.com/jiaozi/
+- 2026 年上/下半年最新真题全科（12 份高清无水印 A4 可打印 PDF + 参考答案速查）：https://tiyuanshe.com/jiaozi/2026-zhongxue.html （中学 301/302）｜ https://tiyuanshe.com/jiaozi/2026-xiaoxue.html （小学 201/202）｜ https://tiyuanshe.com/jiaozi/2026-youer.html （幼儿 101/102）
+- 按学段：https://tiyuanshe.com/jiaozi/zhongxue/ （中学 301/302）｜ https://tiyuanshe.com/jiaozi/xiaoxue/ （小学 201/202）｜ https://tiyuanshe.com/jiaozi/youer/ （幼儿 101/102）
+- 2027 主观题核心考点背诵归纳（科一+科二）：https://tiyuanshe.com/jiaozi/2027-zhuguanti-summary.html
+
+### 7. 计算机软考中高级历年真题与精编笔记（2020–2026，34 份目录）
+- 软考总专题（高级全 5 科 + 中级热科 2 科，高清无水印 A4 重排）：https://tiyuanshe.com/ruankao/
+- 软考高级分科真题：https://tiyuanshe.com/ruankao/architect/ （系统架构设计师）｜ https://tiyuanshe.com/ruankao/itpm/ （信息系统项目管理师/高项）｜ https://tiyuanshe.com/ruankao/analyst/ （系统分析师）｜ https://tiyuanshe.com/ruankao/network/ （网络规划设计师）｜ https://tiyuanshe.com/ruankao/planner/ （系统规划与管理师）
+- 软考中级精编资料：https://tiyuanshe.com/ruankao/software-designer/ （软件设计师 18 章核心笔记与下午题指南）｜ https://tiyuanshe.com/ruankao/net-engineer/ （网络工程师 2024–2026 真题精讲）
+
+### 8. 全国各省市中考历年真题与五三练习
+- 全国中考真题（3215 份，覆盖 30+ 省市）：https://tiyuanshe.com/zhongkao/ ｜ 2025 中考：https://tiyuanshe.com/zhongkao/2025/
+- 五年中考三年模拟（五三）：https://tiyuanshe.com/wusan/
+
+## 站点地图与全站检索
+- 全站自助搜索首页：https://tiyuanshe.com/
+- 完整 XML 站点地图（共 804 条规范页面）：https://tiyuanshe.com/sitemap.xml
