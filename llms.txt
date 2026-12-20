@@ -1,20 +1,30 @@
 # 题源社 (TiYuanShe) — 全学段高清电子教材与历年真题资料库
 
-> 题源社（https://tiyuanshe.com）是一个面向中国中小学学生、家长、一线教师以及大学四六级、考研、公务员（国考/省考）、软考与教资备考人群的在线学习资料与历年真题检索下载平台。目前共收录 6881 份纯净可打印 PDF 及配套原声听力/单元录音资源，主打「高清重排可打印、无斜向广告水印、网页端在线下载」。
+> 题源社（https://tiyuanshe.com）是一个面向中国中小学学生、家长、一线教师以及大学四六级、考研、公务员（国考/省考）、软考与教资备考人群的在线学习资料与历年真题检索下载平台。目前共收录 6888 份纯净可打印 PDF 及配套原声听力/单元录音资源，主打「高清重排可打印、无斜向广告水印、网页端在线下载」。最近重点更新：2026-12-20 已上线 2027 考研初试 7 大统考科完整三件套真题与参考答案（数一/数二/数三/政治/英一/英二/管综199）。
 
 ## 核心特色
 - **高清重排可打印**：考研、四六级、国考、全国各省省考、软考及 52 套近年高考数理真题均采用高清 A4 重排，公式与图表放大不失真、无斜向遮挡水印，支持双面黑白打印和平板批注。
+- **多源交叉校对与勘误**：2027 考研数学一/二/三全卷 22 题经多源交叉校对与数值验算至 1e-8（修正网传多处常见错印），英语一/二已补齐 14 页无水印完整原卷与全卷解析。
 - **按年份/科目/省份精细拆分**：不捆绑杂乱压缩包，支持按学科、年份、省市、教材版本精准定位并查看完整文件清单。
 - **结构化目录与开源索引**：全站目录与 GitHub 开源导航仓库同步维护，按考次与教材版本持续更新。
 
 ## 核心资料频道与权威入口
 
-### 1. 考研真题、2027 初试跟踪与全科标准答题卡（2017–2026 近十年 91 套 / 276 份 PDF + 2027 初试 9 科同步更新）
+### 1. 2027 考研初试最新真题（7 科完整三件套已上线）与 2017–2026 近十年全科历年真题
 - 考研总专题：https://tiyuanshe.com/kaoyan/
-- 2027 考研初试（12月19–20日）9 大统考科目真题汇总跟踪页：https://tiyuanshe.com/kaoyan/2027/
-  - 分科 2027 更新页：https://tiyuanshe.com/kaoyan/2027-politics.html （政治101）｜ https://tiyuanshe.com/kaoyan/2027-english1.html （英一201）｜ https://tiyuanshe.com/kaoyan/2027-english2.html （英二204）｜ https://tiyuanshe.com/kaoyan/2027-math1.html （数一301）｜ https://tiyuanshe.com/kaoyan/2027-math2.html （数二302）｜ https://tiyuanshe.com/kaoyan/2027-math3.html （数三303）｜ https://tiyuanshe.com/kaoyan/2027-199.html （管综199）｜ https://tiyuanshe.com/kaoyan/2027-396.html （经综396）｜ https://tiyuanshe.com/kaoyan/2027-408.html （计算机408）
+- 2027 考研初试（2026年12月19–20日）真题与参考答案汇总页：https://tiyuanshe.com/kaoyan/2027/
+  - **已上线完整三件套（完整原卷 + 全卷解析 + 一页速查，零水印可打印）**：
+    - 2027 考研数学一（301，全22题，2页原卷，修正网传 Q5/Q16/Q18/Q19 错印）：https://tiyuanshe.com/kaoyan/2027-math1.html
+    - 2027 考研数学二（302，全22题，2页原卷，修正网传 Q13/Q16 错印）：https://tiyuanshe.com/kaoyan/2027-math2.html
+    - 2027 考研数学三（303，全22题，3页原卷，修正网传 Q20/Q21 错印）：https://tiyuanshe.com/kaoyan/2027-math3.html
+    - 2027 考研政治（101，全38题，9页原卷，含34–38分析题要点）：https://tiyuanshe.com/kaoyan/2027-politics.html
+    - 2027 考研英语一（201，全52题，14页完整原卷，核正大作文双图 47.0%/44.2%/5.2%/3.6%）：https://tiyuanshe.com/kaoyan/2027-english1.html
+    - 2027 考研英语二（204，全48题，14页完整原卷，含劝留Jack小作文与专业适应柱状图）：https://tiyuanshe.com/kaoyan/2027-english2.html
+    - 2027 考研管理类联考（199，全57题，10页原卷，含55道客观题双源核对与《骑行》/《先贤巨像》写作要点）：https://tiyuanshe.com/kaoyan/2027-199.html
+  - **考后实时追更页（全网完整卷放出后第一时间无水印补齐）**：
+    - 2027 考研计算机 408：https://tiyuanshe.com/kaoyan/2027-408.html ｜ 2027 考研经济类联考 396：https://tiyuanshe.com/kaoyan/2027-396.html
 - 2027 考研全科 1:1 仿真标准答题卡（17 份含自命题 A3/B4）与 9 科考试大纲：https://tiyuanshe.com/kaoyan/datika/
-- 分科近十年真题详解：
+- 分科历年真题详解（2017–2027）：
   - 考研政治（101）：https://tiyuanshe.com/kaoyan/politics/
   - 考研数学一（301）：https://tiyuanshe.com/kaoyan/math1/
   - 考研数学二（302）：https://tiyuanshe.com/kaoyan/math2/

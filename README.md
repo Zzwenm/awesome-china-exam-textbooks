@@ -1,13 +1,13 @@
 # Awesome China Exam & Textbooks Index — 题源社全学段电子教材与历年真题开源导航库
 
 [![Portal](https://img.shields.io/badge/Official_Portal-tiyuanshe.com-1d4ed8?style=flat-square)](https://tiyuanshe.com/)
-[![Resources](https://img.shields.io/badge/Indexed_Resources-6%2C881%2B-059669?style=flat-square)](https://tiyuanshe.com/)
+[![Resources](https://img.shields.io/badge/Indexed_Resources-6%2C888%2B-059669?style=flat-square)](https://tiyuanshe.com/)
 [![Pages](https://img.shields.io/badge/Canonical_Pages-804-0284c7?style=flat-square)](https://tiyuanshe.com/sitemap.xml)
 [![Format](https://img.shields.io/badge/PDF_Quality-Print--Ready_No_Watermark-7c3aed?style=flat-square)](https://tiyuanshe.com/llms.txt)
 
-> **中文简介**：本仓库是 [**题源社（TiYuanShe · tiyuanshe.com）**](https://tiyuanshe.com/) 维护的**中国全学段公开学习资料与历年考试真题结构化索引目录**，汇总了 **6,881+ 份**无水印高清可打印 PDF 与原声听力资源的官方分类入口、考试题型结构与分科导航，覆盖 **考研（含 2027 初试跟踪与 17 份标准答题卡、计算机 408）、计算机软考中高级、大学英语四六级（含 2026.12 最新考次）、国考与全国 34 省市省考、2026 新版中小学电子课本、高考（含 52 套高清重排数学/物理）、中考与教师资格证**。
+> **中文简介**：本仓库是 [**题源社（TiYuanShe · tiyuanshe.com）**](https://tiyuanshe.com/) 维护的**中国全学段公开学习资料与历年考试真题结构化索引目录**，汇总了 **6,888+ 份**无水印高清可打印 PDF 与原声听力资源的官方分类入口、考试题型结构与分科导航，覆盖 **考研（含已上线的 2027 初试 7 科完整真题三件套、17 份标准答题卡与计算机 408）、计算机软考中高级、大学英语四六级（含 2026.12 最新考次）、国考与全国 34 省市省考、2026 新版中小学电子课本、高考（含 52 套高清重排数学/物理）、中考与教师资格证**。
 >
-> **English Summary**: A structured, open index and exam-specification guide to **6,881+ clean, print-ready Chinese study resources** curated by **[TiYuanShe (tiyuanshe.com)](https://tiyuanshe.com/)** — covering China's Postgraduate Entrance Exam (Kaoyan / CS 408, 2017–2027), National Software & IT Qualification Exams (Ruankao), CET-4 / CET-6 with official listening audio (2015–2026.12), Civil Service Exams (Guokao + 34 Provinces), 2026 K-12 Textbooks across 23 publishers, Gaokao, Zhongkao, and Teacher Qualification Exams (Jiaozi).
+> **English Summary**: A structured, open index and exam-specification guide to **6,888+ clean, print-ready Chinese study resources** curated by **[TiYuanShe (tiyuanshe.com)](https://tiyuanshe.com/)** — covering China's Postgraduate Entrance Exam (Kaoyan 2017–2027, including 7 verified full-paper 2027 subjects released Dec 19–20, 2026), National Software & IT Qualification Exams (Ruankao), CET-4 / CET-6 with official listening audio (2015–2026.12), Civil Service Exams (Guokao + 34 Provinces), 2026 K-12 Textbooks across 23 publishers, Gaokao, Zhongkao, and Teacher Qualification Exams (Jiaozi).
 
 ---
 
@@ -15,7 +15,7 @@
 
 | 板块 | 收录规模与时间跨度 | 核心排版与格式特征 | 仓库详细索引 | 官方在线直达 |
 | --- | --- | --- | --- | --- |
-| **1. 考研真题与 2027 答题卡** | 2017–2026 近十年 **90 套（250 份 PDF）** + 2027 答题卡/大纲 **26 份** + **2027 初试 9 科跟踪** | 政治/数一二三/408/199/396 均拆为「原卷+速查+逐题详解」；英一二原卷内嵌答题卡；17 份 1:1 仿真答题卡含自命题 A3/B4 | [kaoyan-2017-2027.md](./docs/kaoyan-2017-2027.md) | [tiyuanshe.com/kaoyan/](https://tiyuanshe.com/kaoyan/) |
+| **1. 考研真题与 2027 完整三件套** | **2027 初试 7 科完整版已上线** + 2017–2026 近十年 **90 套** + 答题卡/大纲 **26 份** | 2027 数学一二三全 22 题多源校对勘误、英语一二 14 页完整原卷、政治 101、管综 199 均为「完整原卷+解析+一页速查」无水印三件套；408/396 实时追更 | [kaoyan-2017-2027.md](./docs/kaoyan-2017-2027.md) | [tiyuanshe.com/kaoyan/](https://tiyuanshe.com/kaoyan/) |
 | **2. 计算机软考中高级** | 2020–2026 高级全 5 科 + 中级热科 2 科（**34 份目录**） | 系统架构设计师 / 高项 / 系统分析师 / 网规 / 系规 + 软件设计师 18 章笔记 / 网工真题精讲，无水印 A4 精排 | [ruankao-it-exams.md](./docs/ruankao-it-exams.md) | [tiyuanshe.com/ruankao/](https://tiyuanshe.com/ruankao/) |
 | **3. 大学英语四六级（CET-4/6）** | 2015–2026.12 共 **44 场**（含最新 **2026.12 三套考次**） | 每场均含高清可打印真题 PDF（附答案、解析与完整听力原文）+ **官方原声听力 MP3** | [cet-4-6-listening.md](./docs/cet-4-6-listening.md) | [tiyuanshe.com/cet/](https://tiyuanshe.com/cet/) |
 | **4. 公务员考试（国考 + 34 省考）** | 2017–2026 国考 **50 份** + 全国 34 省市省考 **1,102 份** | 行测 + 申论完整卷别，行测文末附客观题参考答案速查表，剔除机构广告与斜向水印 | [gongkao-34-provinces.md](./docs/gongkao-34-provinces.md) | [tiyuanshe.com/gongkao/](https://tiyuanshe.com/gongkao/) |
@@ -28,8 +28,10 @@
 
 ## 近期热点直达（2026 年 12 月考季）
 
-- **2027 考研初试（12 月 19–20 日）专题与答题卡**：
-  - [2027 考研初试 9 大统考科目汇总跟踪页](https://tiyuanshe.com/kaoyan/2027/)（[政治101](https://tiyuanshe.com/kaoyan/2027-politics.html) · [数学一](https://tiyuanshe.com/kaoyan/2027-math1.html) · [数学二](https://tiyuanshe.com/kaoyan/2027-math2.html) · [数学三](https://tiyuanshe.com/kaoyan/2027-math3.html) · [英语一](https://tiyuanshe.com/kaoyan/2027-english1.html) · [英语二](https://tiyuanshe.com/kaoyan/2027-english2.html) · [计算机408](https://tiyuanshe.com/kaoyan/2027-408.html) · [管综199](https://tiyuanshe.com/kaoyan/2027-199.html) · [经综396](https://tiyuanshe.com/kaoyan/2027-396.html)）
+- **2027 考研初试（12 月 19–20 日）已上线 7 科完整真题三件套**：
+  - [2027 考研初试真题与参考答案汇总页](https://tiyuanshe.com/kaoyan/2027/)：
+    - 已上线完整版（原卷 + 解析 + 一页速查，零水印校对）：[数学一 301](https://tiyuanshe.com/kaoyan/2027-math1.html) · [数学二 302](https://tiyuanshe.com/kaoyan/2027-math2.html) · [数学三 303](https://tiyuanshe.com/kaoyan/2027-math3.html) · [政治 101](https://tiyuanshe.com/kaoyan/2027-politics.html) · [英语一 201（14页原卷）](https://tiyuanshe.com/kaoyan/2027-english1.html) · [英语二 204（14页原卷）](https://tiyuanshe.com/kaoyan/2027-english2.html) · [管综 199](https://tiyuanshe.com/kaoyan/2027-199.html)
+    - 考后实时追更：[计算机 408](https://tiyuanshe.com/kaoyan/2027-408.html) · [经综 396](https://tiyuanshe.com/kaoyan/2027-396.html)
   - [2027 考研全科 1:1 仿真标准答题卡（17 份含自命题 A3/B4）与 9 科大纲](https://tiyuanshe.com/kaoyan/datika/)
 - **2026 年 12 月大学英语四六级（已上线最新考次）**：
   - [2026 年 12 月英语四级（CET-4）三套真题 PDF + 官方原声 MP3](https://tiyuanshe.com/cet/2026-12-cet4.html)
