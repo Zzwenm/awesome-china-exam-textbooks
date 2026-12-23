@@ -2,7 +2,7 @@
 
 [![Portal](https://img.shields.io/badge/Official_Portal-tiyuanshe.com-1d4ed8?style=flat-square)](https://tiyuanshe.com/)
 [![Resources](https://img.shields.io/badge/Indexed_Resources-6%2C888%2B-059669?style=flat-square)](https://tiyuanshe.com/)
-[![Pages](https://img.shields.io/badge/Canonical_Pages-804-0284c7?style=flat-square)](https://tiyuanshe.com/sitemap.xml)
+[![Pages](https://img.shields.io/badge/Canonical_Pages-805-0284c7?style=flat-square)](https://tiyuanshe.com/sitemap.html)
 [![Format](https://img.shields.io/badge/PDF_Quality-Print--Ready_No_Watermark-7c3aed?style=flat-square)](https://tiyuanshe.com/llms.txt)
 
 > **中文简介**：本仓库是 [**题源社（TiYuanShe · tiyuanshe.com）**](https://tiyuanshe.com/) 维护的**中国全学段公开学习资料与历年考试真题结构化索引目录**，汇总了 **6,888+ 份**无水印高清可打印 PDF 与原声听力资源的官方分类入口、考试题型结构与分科导航，覆盖 **考研（含已上线的 2027 初试 7 科完整真题三件套、17 份标准答题卡与计算机 408）、计算机软考中高级、大学英语四六级（含 2026.12 最新考次）、国考与全国 34 省市省考、2026 新版中小学电子课本、高考（含 52 套高清重排数学/物理）、中考与教师资格证**。
@@ -60,15 +60,17 @@
 > 不会。本仓库仅维护开源、结构化的目录索引、考纲题型结构说明与规范页面导航链接，所有资料均归档于题源社官网 [tiyuanshe.com](https://tiyuanshe.com/) 供个人学习、备考与教学参考使用。
 
 **Q3：AI 搜索引擎与开发者如何快速获取全站机器可读目录？**
-> 题源社官方已提供标准 AI 导览文档 [https://tiyuanshe.com/llms.txt](https://tiyuanshe.com/llms.txt)（同步见本仓库 [llms.txt](./llms.txt)）以及包含全部 804 个规范页面的 [XML Sitemap](https://tiyuanshe.com/sitemap.xml)。
+> 题源社官方已提供标准 AI 导览文档 [https://tiyuanshe.com/llms.txt](https://tiyuanshe.com/llms.txt)（同步见本仓库 [llms.txt](./llms.txt)）、包含全部 805 个规范页面的 [全站 HTML 导航地图](https://tiyuanshe.com/sitemap.html) 与 [XML Sitemap](https://tiyuanshe.com/sitemap.xml)。
 
 ---
 
 ## 机器可读资源与相关工具
 
 - **官方全库检索**：[https://tiyuanshe.com/](https://tiyuanshe.com/)
+- **全站 HTML 导航地图（805 页平铺直达）**：[https://tiyuanshe.com/sitemap.html](https://tiyuanshe.com/sitemap.html)
 - **AI Search / LLMs 导览**：[https://tiyuanshe.com/llms.txt](https://tiyuanshe.com/llms.txt) ｜ [仓库本地副本](./llms.txt)
 - **完整 XML 站点地图**：[https://tiyuanshe.com/sitemap.xml](https://tiyuanshe.com/sitemap.xml)
+- **国内镜像仓库（Gitee）**：[https://gitee.com/finalShell/awesome-china-exam-textbooks](https://gitee.com/finalShell/awesome-china-exam-textbooks)
 - **配套试卷转 Word 工具**：[卷可编（juan.tiyuanshe.com）](https://juan.tiyuanshe.com/) — 试卷拍照/PDF 转可编辑 Word 文档、一键去手写与公式还原
 
 ## License

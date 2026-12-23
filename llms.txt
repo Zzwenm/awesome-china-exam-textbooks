@@ -84,5 +84,7 @@
 
 ## 站点地图与全站检索
 - 全站自助搜索首页：https://tiyuanshe.com/
-- 完整 XML 站点地图（共 804 条规范页面）：https://tiyuanshe.com/sitemap.xml
+- 全站 HTML 导航地图（共 805 条规范页面平铺目录）：https://tiyuanshe.com/sitemap.html
+- 完整 XML 站点地图（共 805 条规范页面）：https://tiyuanshe.com/sitemap.xml
 - GitHub 开源导航仓库：https://github.com/Zzwenm/awesome-china-exam-textbooks
+- Gitee 国内镜像仓库：https://gitee.com/finalShell/awesome-china-exam-textbooks
