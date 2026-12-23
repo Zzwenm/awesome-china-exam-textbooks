@@ -1,6 +1,6 @@
 # 题源社 (TiYuanShe) — 全学段高清电子教材与历年真题资料库
 
-> 题源社（https://tiyuanshe.com）是一个面向中国中小学学生、家长、一线教师以及大学四六级、考研、公务员（国考/省考）、软考与教资备考人群的在线学习资料与历年真题检索下载平台。目前共收录 6888 份纯净可打印 PDF 及配套原声听力/单元录音资源，主打「高清重排可打印、无斜向广告水印、网页端在线下载」。最近重点更新：2026-12-20 已上线 2027 考研初试 7 大统考科完整三件套真题与参考答案（数一/数二/数三/政治/英一/英二/管综199）。
+> 题源社（https://tiyuanshe.com）是一个面向中国中小学学生、家长、一线教师以及大学四六级、考研、公务员（国考/省考）、软考与教资备考人群的在线学习资料与历年真题检索下载平台。目前共收录 6908 份纯净可打印 PDF 及配套原声听力/单元录音资源，主打「高清重排可打印、无斜向广告水印、网页端在线下载」。最近重点更新：2026-12-23 补齐软考中级 4 大热门科目全量无水印真题与新教材笔记（系统集成项目管理工程师/软件设计师/网络工程师/数据库系统工程师，软考总计 9 科 54 套）；2026-12-20 已上线 2027 考研初试 7 大统考科完整三件套真题与参考答案（数一/数二/数三/政治/英一/英二/管综199）。
 
 ## 核心特色
 - **高清重排可打印**：考研、四六级、国考、全国各省省考、软考及 52 套近年高考数理真题均采用高清 A4 重排，公式与图表放大不失真、无斜向遮挡水印，支持双面黑白打印和平板批注。
@@ -73,10 +73,10 @@
 - 按学段：https://tiyuanshe.com/jiaozi/zhongxue/ （中学 301/302）｜ https://tiyuanshe.com/jiaozi/xiaoxue/ （小学 201/202）｜ https://tiyuanshe.com/jiaozi/youer/ （幼儿 101/102）
 - 2027 主观题核心考点背诵归纳（科一+科二）：https://tiyuanshe.com/jiaozi/2027-zhuguanti-summary.html
 
-### 7. 计算机软考中高级历年真题与精编笔记（2020–2026，34 份目录）
-- 软考总专题（高级全 5 科 + 中级热科 2 科，高清无水印 A4 重排）：https://tiyuanshe.com/ruankao/
-- 软考高级分科真题：https://tiyuanshe.com/ruankao/architect/ （系统架构设计师）｜ https://tiyuanshe.com/ruankao/itpm/ （信息系统项目管理师/高项）｜ https://tiyuanshe.com/ruankao/analyst/ （系统分析师）｜ https://tiyuanshe.com/ruankao/network/ （网络规划设计师）｜ https://tiyuanshe.com/ruankao/planner/ （系统规划与管理师）
-- 软考中级精编资料：https://tiyuanshe.com/ruankao/software-designer/ （软件设计师 18 章核心笔记与下午题指南）｜ https://tiyuanshe.com/ruankao/net-engineer/ （网络工程师 2024–2026 真题精讲）
+### 7. 计算机软考中高级历年真题与精编笔记（2020–2026，9 科共 54 份目录）
+- 软考总专题（高级全 5 科 + 中级 4 大核心科，高清无水印 A4 重排）：https://tiyuanshe.com/ruankao/
+- 软考高级全 5 科真题：https://tiyuanshe.com/ruankao/architect/ （系统架构设计师）｜ https://tiyuanshe.com/ruankao/itpm/ （信息系统项目管理师/高项）｜ https://tiyuanshe.com/ruankao/analyst/ （系统分析师）｜ https://tiyuanshe.com/ruankao/network/ （网络规划设计师）｜ https://tiyuanshe.com/ruankao/planner/ （系统规划与管理师）
+- 软考中级 4 大核心科真题与新教材笔记：https://tiyuanshe.com/ruankao/scpm/ （系统集成项目管理工程师/中项：2025–2026 第3版新教材核心笔记/公式/高频题库 + 2020–2023 真题）｜ https://tiyuanshe.com/ruankao/software-designer/ （软件设计师：2020–2024 历年真题 + 18 章精编笔记）｜ https://tiyuanshe.com/ruankao/net-engineer/ （网络工程师：2020–2024 历年真题 + 2024–2026 真题精讲）｜ https://tiyuanshe.com/ruankao/db-engineer/ （数据库系统工程师：2020–2023 基础知识/应用技术历年真题）
 
 ### 8. 全国各省市中考历年真题与五三练习
 - 全国中考真题（3215 份，覆盖 30+ 省市）：https://tiyuanshe.com/zhongkao/ ｜ 2025 中考：https://tiyuanshe.com/zhongkao/2025/
@@ -84,7 +84,7 @@
 
 ## 站点地图与全站检索
 - 全站自助搜索首页：https://tiyuanshe.com/
-- 全站 HTML 导航地图（共 805 条规范页面平铺目录）：https://tiyuanshe.com/sitemap.html
-- 完整 XML 站点地图（共 805 条规范页面）：https://tiyuanshe.com/sitemap.xml
+- 全站 HTML 导航地图（共 827 条规范页面平铺目录）：https://tiyuanshe.com/sitemap.html
+- 完整 XML 站点地图（共 827 条规范页面）：https://tiyuanshe.com/sitemap.xml
 - GitHub 开源导航仓库：https://github.com/Zzwenm/awesome-china-exam-textbooks
 - Gitee 国内镜像仓库：https://gitee.com/finalShell/awesome-china-exam-textbooks
